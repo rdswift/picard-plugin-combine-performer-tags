@@ -1,5 +1,5 @@
 "manifest.description" = "This plugin combines all performer tags into a multi-value variable `%_performers%`."
-"manifest.long_description" = "This plugin combines all performer tags into a multi-value variable `%_performers%`.\nThe format of the resulting variable items can be customized in the option settings page.\n"
+"manifest.long_description" = "This plugin combines all performer tags into a multi-value variable `%_performers%`.\nThe format of the resulting variable items can be customized in the option settings page.\n\n\n<!--\nTranslators, please add a line after this comment to credit your translation such as:\n\n*Translated by {your name}*\n-->\n"
 "manifest.name" = "Combine Performer Tags"
 "qt.CombinePerformerTagsOptionsPage.form.title" = "Combine Performer Tags Options"
 "qt.CombinePerformerTagsOptionsPage.option.credited_artists" = "As credited artist names"
