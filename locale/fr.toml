@@ -1,6 +1,7 @@
 "manifest.description" = "Ce plugin regroupe toutes les balises d'interprète dans une variable à valeurs multiples `%_performers%`."
-"manifest.long_description" = "Ce plugin regroupe toutes les balises d'interprète dans une variable à valeurs multiples `%_performers%`.\nLe format des éléments de la variable obtenue peut être personnalisé dans la page des paramètres.\n"
+"manifest.long_description" = "Ce plugin regroupe toutes les balises d'interprète dans une variable à valeurs multiples `%_performers%`.\nLe format des éléments de la variable obtenue peut être personnalisé dans la page des paramètres."
 "manifest.name" = "Combiner les balises d'artiste"
+"manifest.translator" = "Traduit à l'aide de DeepL"
 "qt.CombinePerformerTagsOptionsPage.form.title" = "Combiner les options des balises d'artiste"
 "qt.CombinePerformerTagsOptionsPage.option.credited_artists" = "Sous le nom des artistes crédités"
 "qt.CombinePerformerTagsOptionsPage.option.credited_instruments" = "Sous le nom des instruments crédités"

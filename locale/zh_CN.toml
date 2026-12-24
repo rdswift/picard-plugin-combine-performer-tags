@@ -1,5 +1,5 @@
 "manifest.description" = "此插件将所有表演者标签合并到一个多值变量 `%_performers%` 中。"
-"manifest.long_description" = "此插件将所有表演者标签合并到一个多值变量 `%_performers%` 中。\n结果变量的项格式可以在选项设置页面中自定义。\n"
+"manifest.long_description" = "此插件将所有表演者标签合并到一个多值变量 `%_performers%` 中。\n结果变量的项格式可以在选项设置页面中自定义。"
 "manifest.name" = "合并表演者标签"
 "qt.CombinePerformerTagsOptionsPage.form.title" = "合并表演者标签选项"
 "qt.CombinePerformerTagsOptionsPage.option.credited_artists" = "按署名艺术家名称"

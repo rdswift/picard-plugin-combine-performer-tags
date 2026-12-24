@@ -1,6 +1,7 @@
 "manifest.description" = "Овај додатак комбинује све ознаке извођача у променљиву вишеструке вредности `%_performers%`."
-"manifest.long_description" = "Овај додатак комбинује све ознаке извођача у променљиву вишеструке вредности `%_performers%`.\nФормат добијене променљиве може да се прилагоди на страници опција подешавања.\n\n\n<!--\nTranslators, please add a line after this comment to credit your translation such as:\n\n*Translated by {your name}*\n-->\n*Превео Иван Пешић*\n"
+"manifest.long_description" = "Овај додатак комбинује све ознаке извођача у променљиву вишеструке вредности `%_performers%`.\nФормат добијене променљиве може да се прилагоди на страници опција подешавања."
 "manifest.name" = "Комбинуј ознаке извођача"
+"manifest.translator" = "Превео Иван Пешић"
 "qt.CombinePerformerTagsOptionsPage.form.title" = "Опције комбиновања ознака извођача"
 "qt.CombinePerformerTagsOptionsPage.option.credited_artists" = "Као имена уметника наведена у заслугама"
 "qt.CombinePerformerTagsOptionsPage.option.credited_instruments" = "Као имена инструмената наведена у заслугама"
